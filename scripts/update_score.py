@@ -28,7 +28,7 @@ def get_score():
     ]
 
     if not habs_games:
-        return "MTL no game"
+        return "MTL"
 
     # Prefer a live game; otherwise use the most recent game.
     live_games = [
